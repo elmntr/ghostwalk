@@ -1,0 +1,26 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio files
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# OSMDroid cache (if stored in project dir, though usually on device)
+osmdroid/
